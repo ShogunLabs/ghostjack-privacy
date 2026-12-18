@@ -5,7 +5,7 @@ title: GhostJack Privacy Policy
 # GhostJack Privacy Policy
 
 
-Last updated: 2026-12-18. Applies to GhostJack for Windows and GhostJack for Android, published by ShogunLabs.
+Last updated: 2026-12-19. Applies to GhostJack for Windows and GhostJack for Android, published by ShogunLabs.
 
 This policy describes what the software does today. If a later version changes any of it (for example, adding ads or an online service), this policy is updated before that version is released.
 
@@ -78,6 +78,12 @@ ShogunLabs collects nothing, so there is nothing to opt out of there. For ads, u
 
 Changes to this policy are listed in the history of this page's repository at https://github.com/ShogunLabs/ghostjack-privacy/commits/main.
 
+## This website
+
+This page and the GhostJack download page count visits with Umami, a privacy-focused service. It sets no cookies, stores no personal data and respects Do Not Track. The pairing page used by QR codes has no analytics.
+
 ## Contact
 
 Questions: reachoutneerajkumar@gmail.com.
+
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6d27c03c-d605-46df-94a6-1e42cdef79b4" data-do-not-track="true"></script>
