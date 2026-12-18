@@ -4,16 +4,18 @@ title: GhostJack Privacy Policy
 
 # GhostJack Privacy Policy
 
+
 Last updated: 2026-12-18. Applies to GhostJack for Windows and GhostJack for Android, published by ShogunLabs.
 
 This policy describes what the software does today. If a later version changes any of it (for example, adding ads or an online service), this policy is updated before that version is released.
 
 ## Summary
 
-- GhostJack has no accounts, no analytics, no advertising and no crash reporting.
-- Your PC's audio goes from your PC to your paired phone, encrypted, over your own network. ShogunLabs never receives it.
+- GhostJack has no accounts, no analytics and no crash reporting. The Windows app has no ads.
+- The Android app shows ads from Google AdMob: one full-screen ad when the app starts and one banner on the Play screen. They are never shown over a stream that is playing. See "Advertising" below.
+- Your PC's audio goes from your PC to your paired phone, encrypted, over your own network. ShogunLabs and the ad network never receive it.
 - GhostJack never records or saves your audio.
-- Nothing about you is sent to ShogunLabs or to any third party.
+- ShogunLabs receives nothing about you. Google AdMob receives the data described under "Advertising" when the Android app requests an ad.
 
 ## What GhostJack does with audio
 
@@ -41,8 +43,18 @@ This data stays on the device. Removing a phone in the Windows app, clearing the
 ## Network use
 
 - The apps talk to each other on your local network (Wi-Fi) or over a USB cable. The PC announces itself on the local network so your phone can find it. That announcement contains a random identifier, the PC's name and its ports, and is not sent beyond your network.
-- The Android app does not contact any server run by ShogunLabs or anyone else.
+- The Android app does not contact any server run by ShogunLabs. It contacts Google's ad servers to load ads (see "Advertising"). Streaming never uses the internet.
 - Two buttons open a web page in your browser when you tap them: the Android power-saving help page (dontkillmyapp.com) and, on Windows, the VB-Audio virtual cable download page (vb-audio.com). Those sites have their own privacy policies. GhostJack sends them nothing.
+
+## Advertising (Android app only)
+
+The Android app uses Google AdMob to show ads: a full-screen ad shortly after the app starts and a banner on the Play screen, each labelled as an advertisement. The Windows app shows no ads.
+
+- **What AdMob receives:** when an ad is requested, Google's ads SDK on your phone sends your device's advertising ID, IP address, device model and operating system, app name and version, and your approximate location derived from the IP address. Google may use this to choose and measure ads. Google's own policy applies: https://policies.google.com/technologies/ads
+- **What it does not receive:** your audio, the names or addresses of your PCs, your pairing keys or your settings.
+- **Consent:** where the law requires it (for example the European Economic Area and the United Kingdom), the app shows Google's consent form before any ad is requested. You can change your choice later in Settings, Privacy, Ad privacy choices.
+- **Your controls:** you can reset or delete your advertising ID in Android Settings, Privacy, Ads. Uninstalling the app stops all ad requests.
+- **Children:** the app is not directed to children under 13 (or the age set by local law).
 
 ## Android permissions
 
@@ -52,14 +64,15 @@ This data stays on the device. Removing a phone in the Windows app, clearing the
 | Multicast state, nearby Wi-Fi devices | Find your PC on the local network. The app does not use this to locate you. |
 | Foreground service (media playback), wake lock | Keep playing with the screen off. |
 | Notifications | Show the "now playing" notification that controls playback. |
+| Advertising ID (`AD_ID`, `ACCESS_ADSERVICES_AD_ID`) | Let Google AdMob load and measure ads. |
 
 ## Children
 
-GhostJack does not collect personal information from anyone, including children.
+ShogunLabs does not collect personal information from anyone, including children. The ad network's data use is described under "Advertising".
 
 ## Your choices
 
-There is nothing to opt out of, because nothing is collected. To remove everything GhostJack stores, remove the phone in the Windows app and uninstall both apps.
+ShogunLabs collects nothing, so there is nothing to opt out of there. For ads, use Ad privacy choices in the app or your Android ads settings. To remove everything GhostJack stores, remove the phone in the Windows app and uninstall both apps.
 
 ## Changes
 
