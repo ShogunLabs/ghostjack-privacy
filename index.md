@@ -12,7 +12,7 @@ This policy describes what the software does today. If a later version changes a
 ## Summary
 
 - GhostJack has no accounts, no analytics and no crash reporting. The Windows app has no ads.
-- The Android app shows ads from Google AdMob: one banner on the Play screen. They are never shown over a stream that is playing. See "Advertising" below.
+- The Android app shows ads from Google AdMob: one banner on the Play screen. It is never shown over a stream that is playing. See "Advertising" below.
 - Your PC's audio goes from your PC to your paired phone, encrypted, over your own network. ShogunLabs and the ad network never receive it.
 - GhostJack never records or saves your audio.
 - ShogunLabs receives nothing about you. Google AdMob receives the data described under "Advertising" when the Android app requests an ad.
