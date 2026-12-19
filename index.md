@@ -12,7 +12,7 @@ This policy describes what the software does today. If a later version changes a
 ## Summary
 
 - GhostJack has no accounts, no analytics and no crash reporting. The Windows app has no ads.
-- The Android app shows ads from Google AdMob: one full-screen ad when the app starts and one banner on the Play screen. They are never shown over a stream that is playing. See "Advertising" below.
+- The Android app shows ads from Google AdMob: one banner on the Play screen. They are never shown over a stream that is playing. See "Advertising" below.
 - Your PC's audio goes from your PC to your paired phone, encrypted, over your own network. ShogunLabs and the ad network never receive it.
 - GhostJack never records or saves your audio.
 - ShogunLabs receives nothing about you. Google AdMob receives the data described under "Advertising" when the Android app requests an ad.
@@ -48,7 +48,7 @@ This data stays on the device. Removing a phone in the Windows app, clearing the
 
 ## Advertising (Android app only)
 
-The Android app uses Google AdMob to show ads: a full-screen ad shortly after the app starts and a banner on the Play screen, each labelled as an advertisement. The Windows app shows no ads.
+The Android app uses Google AdMob to show ads: a banner on the Play screen, labelled as an advertisement. The Windows app shows no ads.
 
 - **What AdMob receives:** when an ad is requested, Google's ads SDK on your phone sends your device's advertising ID, IP address, device model and operating system, app name and version, and your approximate location derived from the IP address. Google may use this to choose and measure ads. Google's own policy applies: https://policies.google.com/technologies/ads
 - **What it does not receive:** your audio, the names or addresses of your PCs, your pairing keys or your settings.
@@ -60,9 +60,9 @@ The Android app uses Google AdMob to show ads: a full-screen ad shortly after th
 
 Premium is a one-time purchase. On the web it is sold by Dodo Payments, which acts as our reseller and merchant of record. Dodo collects what it needs for the payment, the receipt and tax (such as your name, email address, country and payment details) under its own privacy policy, and emails you a licence key. GhostJack never sees your card or UPI details.
 
-The app sends your licence key to our licence service and to Dodo to unlock Premium, and checks it with Dodo again from time to time. To keep a licence on one phone at a time, the licence service stores the key (encrypted) with a scrambled identifier of the phone that holds it (a hash of Android's per-app ID, which cannot be turned back into the ID) and the time it last changed.
+The app sends your licence key only to our licence service, over an encrypted connection. The service checks it with Dodo when Premium is unlocked and again from time to time. To keep a licence on one phone at a time, the licence service stores the key (encrypted) with a scrambled identifier of the phone that holds it, and the time it last changed. The identifier is made on the phone: on Android 8 and later from Android's per-app ID, on older phones at random. The service stores it only in a further scrambled form, and never sends it to Dodo. The licence key is not included in Android backups.
 
-When you buy, Dodo also sends the licence service your name, email address, country, the amount paid, and whether you asked for update emails. We use these to provide support and handle refunds. We email buyers about updates or offers only if they ticked that box at checkout, and every such email has an unsubscribe link. To have your purchase record deleted, email us; Dodo keeps its own records as the law requires.
+When you buy, Dodo sends the licence service your country, the amount paid, and whether you asked for update emails. Only if you ticked that box does the licence service also keep your name and email address, to send you updates or offers, and every such email has an unsubscribe link. Otherwise your name and email stay with Dodo, and we look them up there only to answer a support or refund request you send us. To have your purchase record deleted, email us; Dodo keeps its own records as the law requires.
 
 When the app is installed from outside Google Play, it also asks the licence service once each time it opens whether this phone already holds a licence, so a reinstall gets Premium back. That request carries only the scrambled phone identifier.
 
