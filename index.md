@@ -64,6 +64,8 @@ The app sends your licence key to our licence service and to Dodo to unlock Prem
 
 When you buy, Dodo also sends the licence service your name, email address, country, the amount paid, and whether you asked for update emails. We use these to provide support and handle refunds. We email buyers about updates or offers only if they ticked that box at checkout, and every such email has an unsubscribe link. To have your purchase record deleted, email us; Dodo keeps its own records as the law requires.
 
+When the app is installed from outside Google Play, it also asks the licence service once each time it opens whether this phone already holds a licence, so a reinstall gets Premium back. That request carries only the scrambled phone identifier.
+
 The licence service runs on Cloudflare, which sees your IP address when the app contacts it. We do not store IP addresses.
 
 The page you return to after paying has no analytics. Your licence key reaches GitHub, which hosts that page, as part of its address.
