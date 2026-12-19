@@ -60,7 +60,11 @@ The Android app uses Google AdMob to show ads: a full-screen ad shortly after th
 
 Premium is a one-time purchase. On the web it is sold by Dodo Payments, which acts as our reseller and merchant of record. Dodo collects what it needs for the payment, the receipt and tax (such as your name, email address, country and payment details) under its own privacy policy, and emails you a licence key. GhostJack never sees your card or UPI details.
 
-The app sends your licence key to our licence service and to Dodo to unlock Premium, and checks it again from time to time. To keep a licence on one phone at a time, the licence service stores the key together with a scrambled identifier of the phone (a hash of Android's per-app ID, which cannot be turned back into the ID) and the time of the last check. We see the name, email address and country of buyers in Dodo's dashboard, and use them to provide support and handle refunds. We email buyers about updates or offers only if they agreed to it at checkout, and every such email has an unsubscribe link.
+The app sends your licence key to our licence service and to Dodo to unlock Premium, and checks it with Dodo again from time to time. To keep a licence on one phone at a time, the licence service stores the key (encrypted) with a scrambled identifier of the phone that holds it (a hash of Android's per-app ID, which cannot be turned back into the ID) and the time it last changed.
+
+When you buy, Dodo also sends the licence service your name, email address, country, the amount paid, and whether you asked for update emails. We use these to provide support and handle refunds. We email buyers about updates or offers only if they ticked that box at checkout, and every such email has an unsubscribe link. To have your purchase record deleted, email us; Dodo keeps its own records as the law requires.
+
+The licence service runs on Cloudflare, which sees your IP address when the app contacts it. We do not store IP addresses.
 
 The page you return to after paying has no analytics. Your licence key reaches GitHub, which hosts that page, as part of its address.
 
